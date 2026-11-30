@@ -1,22 +1,26 @@
 # Rachel's ads to-do list
 
-Kept up to date by the ads agent (and the weekly check). Most urgent first. Last full sweep: Oct 16, 2026. Weekly check Nov 23, 2026 (ads/reviews/weekly/2026-11-23.md): nothing new could be ticked off. The Black Friday sale started today with no Meta sale campaign, no sale ads and no Google Promotion asset.
+Kept up to date by the ads agent (and the weekly check). Most urgent first. Last full sweep: Oct 16, 2026. Weekly check Nov 30, 2026 (ads/reviews/weekly/2026-11-30.md): ticked off #8, #2, #4 (a BFCM Meta campaign with sale ads and Google sale changes appeared Nov 24 to 28, not made by the agent). Sale ends tonight.
 
 ## Open
 | # | To-do | Why it matters | Due |
 |---|---|---|---|
-| 8 | **Reply to Melissa (Everlign) for Abhi's BFCM plan** (draft reply in ads/reviews/weekly/2026-11-23.md): Meta warm-only sale ads? Keep Google on, add the sale offer (Promotion asset), budget back to CA$50 for the sale? | All Meta ads are off since Nov 23; the sale runs to Nov 30 | Today (Nov 23) |
-| 2 | **Extra ad budget for the sale** (agent proposed CA$20/day Nov 25–30, warm only); now part of #8 | Decide with the new manager | Nov 23–24 |
-| 4 | **Black Friday creative** (sale versions of the best ads) | Too late for most of the sale; the fallback is existing ads with the offer in the text | Overdue (Nov 9) |
+| 9 | **Tell the agent who changed Google and Meta Nov 24 to 28** (Google Canada paused, new Google "DIM Supplement / Nov 2026" campaign at CA$25/day on Maximize Clicks, Promotion asset; Meta "BFCM 2026 / CA+US" campaign). Is it Abhi / Everlign? Should Canada stay paused? | Changes aren't in the change logs; Canada was the only Google campaign making money (~CA$103 per sale since Oct 14). Needed for the Dec 1 review | Dec 1 |
 | 1 | **Edit the CA Founder Ad 2023 video** (remove the cocoonskincare.ca ending, CapCut), swap it into the paused ad "CA Founder Ad 2023", turn the ad on | Proven has had no live ads since Nov 10 | ASAP |
-| 6 | Fresh creative for Meta Testing: 2–4 new ads (testimonials, founder story and the TikTok High Estrogen style have worked) | Meta has no live ads at all since Nov 23 | ASAP |
-| 3 | **"How did you hear about us?" after checkout** (Shopify app) | Only clear way to see whether Google or Meta brought each new customer; the sale blurs the numbers | Overdue (was before Nov 23) |
-| 7 | Black Friday reminder email (Klaviyo) | Part of the sale brief | Nov 27 |
+| 6 | Fresh creative for Meta Testing: 2–4 new ads (testimonials, founder story and the TikTok High Estrogen style have worked); agree with the new ads manager who makes them | After tonight Meta has no live ads at all | ASAP (after the sale) |
+| 3 | **"How did you hear about us?" after checkout** (Shopify app) | Only clear way to see whether Google or Meta brought each new customer | Overdue |
+| 7 | Black Friday reminder email (Klaviyo): agent can't check Klaviyo; tick off if sent | Part of the sale brief | Was Nov 27 |
 | 5 | Optional: Founder Ad (Quiz) video with the cocoonskincare.ca address bar blurred → add as a new ad in Proven | Small; the .ca isn't clickable | Any time |
 
-## Waiting for Rachel's OK (weekly check Nov 23)
-2. Meta BFCM (CA$20/day Nov 25–30, warm only, existing ads) and 3. Google Promotion asset (15% / 30% off, to Nov 30): Rachel is asking the new ads manager first (#8).
-- Dropped: Google seasonality adjustment (agent advised skipping Nov 16; no answer, and the sale has started).
+## Waiting for Rachel's OK
+- Nothing (weekly check Nov 30: no rule triggered).
+
+## Done Nov 24–28, 2026 (seen by weekly check Nov 30; not made by the agent)
+- #8 BFCM plan / reply to Melissa: a plan went live. Meta "Balance | Sales | BFCM 2026 | CA+US" (CA$40/day, Nov 28 to 30, ends itself tonight; Canada + US, Quebec not excluded, Advantage+ with warm audiences as suggestions): CA$120, 0 sales so far.
+- #2 Extra sale budget: decided (Meta BFCM CA$40/day; Google DIM campaign CA$25/day).
+- #4 Black Friday creative: 4 "Statics | BF" sale ads.
+- Google: Promotion asset 30% off Nov 24 to 30; Canada campaign paused ~Nov 24; new "Sales | Search | DIM Supplement | Nov 2026" from Nov 28 (CA$72, 0 sales so far).
+- Dropped earlier: Google seasonality adjustment.
 
 ## Done Nov 23, 2026 (Rachel OK)
 - Paused Meta ad set "Testing – TikTok" (all 3 ads). High Estrogen (Product) went over the kill line: CA$779 for 5.5 sales = ~CA$142 per sale. **All Meta ads are now off.**
@@ -40,6 +44,8 @@ Kept up to date by the ads agent (and the weekly check). Most urgent first. Last
 - Added Google Canada watch rule (CA$600 spent and over ~CA$126 per sale → propose a fix).
 
 ## Agent's upcoming (no action from Rachel)
+- Nov 30 status: Meta CA$132 for 0 sales this week (BFCM CA$120, 0 add-to-carts); Shopify 0 Meta orders. Google CA$95 for 1 sale. Website search purchase rate 2.3% vs 1.8% baseline (organic 4.4%, paid 1.1%).
+- Dec 1 monthly review: check the BFCM Meta campaign and Promotion asset really stopped; decide Google Canada (paused, ~CA$103 per sale) vs the new DIM campaign (Max Clicks, no sales yet); judge the sale on real Shopify orders.
 - Nov 23 status: Google Canada back under the limit (CA$113 per sale since Oct 14; watch rule off, CA$15/day stays). Meta CA$328 for 1 sale this week; Shopify shows 0 Meta orders.
 - Nov 25 and Nov 28: quick sale checks (plan). Dec 1: monthly review (paid Google visitors buy at 0.9% vs organic 2.9%; judge Canada budget; turn off sale-only items).
 - Nov 16 status: TikTok High Estrogen (Product) is the only working Meta ad (~CA$108 per sale, all 3 sales last week). Google Canada watch rule triggered (proposal above).
