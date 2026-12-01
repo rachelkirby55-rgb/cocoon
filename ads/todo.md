@@ -1,6 +1,6 @@
 # Rachel's ads to-do list
 
-Kept up to date by the ads agent (and the weekly check). Most urgent first. Last full sweep: Oct 16, 2026. Weekly check Nov 30, 2026 (ads/reviews/weekly/2026-11-30.md): ticked off #8, #2, #4 (a BFCM Meta campaign with sale ads and Google sale changes appeared Nov 24 to 28, not made by the agent). Sale ends tonight.
+Kept up to date by the ads agent (and the weekly check). Most urgent first. Last full sweep: Oct 16, 2026. Monthly review Dec 1, 2026 (ads/reviews/2026-11.md). Weekly check Nov 30, 2026 (ads/reviews/weekly/2026-11-30.md): ticked off #8, #2, #4 (a BFCM Meta campaign with sale ads and Google sale changes appeared Nov 24 to 28, not made by the agent). Sale ends tonight.
 
 ## Open
 | # | To-do | Why it matters | Due |
@@ -13,7 +13,7 @@ Kept up to date by the ads agent (and the weekly check). Most urgent first. Last
 | 5 | Optional: Founder Ad (Quiz) video with the cocoonskincare.ca address bar blurred → add as a new ad in Proven | Small; the .ca isn't clickable | Any time |
 
 ## Waiting for Rachel's OK
-- Nothing (weekly check Nov 30: no rule triggered).
+- November monthly review (ads/reviews/2026-11.md), proposals 1–9. Main ones: #1 swap Google back (pause the new broad/Max Clicks "DIM Supplement / Nov 2026" campaign: CA$108, 0 sales; turn the old Canada campaign back on at CA$15/day: CA$103 per sale since Oct 14). #5 make sure the Meta BFCM campaign is off. #6 Meta stays at CA$0 in December; restart in January with 3 new ads (#7).
 
 ## Done Nov 24–28, 2026 (seen by weekly check Nov 30; not made by the agent)
 - #8 BFCM plan / reply to Melissa: a plan went live. Meta "Balance | Sales | BFCM 2026 | CA+US" (CA$40/day, Nov 28 to 30, ends itself tonight; Canada + US, Quebec not excluded, Advantage+ with warm audiences as suggestions): CA$120, 0 sales so far.
