@@ -90,3 +90,8 @@ Capsule size is only known at production, so every jar must work for size 0 OR 0
 ## Files
 - `procurement/Amber_Jar_Sourcing_Analysis.xlsx`: the full analysis. The straight-sided plans are in its Final Recommendation tab (Plan B = regular; frosted = China 4/6 oz + 8 oz by DDP air), and fit is on the Capsule Sizing tab. It's very detailed; the owner prefers simple summaries.
 - `.claude/agents/procurement.md`: the procurement agent's rules and business context.
+
+## Update (Dec 8)
+- **Dean confirmed the Das frosted jars** work on his line (email Nov 24: "These should be good"). Rachel supplies jars + lids; Dean supplies fill, plastic seal, cotton. Dean is still pricing the PO and checking the milk thistle extract ratio (Dec 3).
+- **Das 8 oz frosted amber + black PP lid quote:** MOQ 1,000 at US$0.58 = US$580. Shipping to RDE Sarnia: sea +US$840 (35–40 days, total US$1,420 ≈ CA$2,020) or air +US$2,290 (12–15 days, total US$2,870 ≈ CA$4,090). Recommended sea unless jars are needed at Dean's before ~mid-Feb. Confirm duties/taxes are included (DDP) and the production time (Chinese New Year 2027 = Feb 6).
+- **UPS brokerage account (ref 2183531):** forms signed and scanned Dec 3; send to jeanrobichaud@ups.com. CARM: RPP approved Nov 20.
