@@ -1,19 +1,19 @@
 # Rachel's ads to-do list
 
-Kept up to date by the ads agent (and the weekly check). Most urgent first. Last full sweep: Oct 16, 2026. Monthly review Dec 1, 2026 (ads/reviews/2026-11.md). Weekly check Dec 14, 2026 (ads/reviews/weekly/2026-12-14.md): Meta CA$0 this week. Google DIM campaign CA$282, 0 sales since Nov 28 (spend slowed to ~CA$5/day, cause unknown). Only 1 website order this week. The Dec 1 review still needs Rachel's answers.
+Kept up to date by the ads agent (and the weekly check). Most urgent first. Last full sweep: Oct 16, 2026. Monthly review Dec 1, 2026 (ads/reviews/2026-11.md). Weekly check Dec 21, 2026 (ads/reviews/weekly/2026-12-21.md): Meta CA$0. Google CA$8, 0 sales; the DIM campaign was paused ~Dec 16 (not by the agent), so **Google has nothing live**. Website 133 sessions, 2 orders (both returning), 0 new customers. The Dec 1 review still needs Rachel's answers.
 
 ## Open
 | # | To-do | Why it matters | Due |
 |---|---|---|---|
-| 10 | **Answer the Dec 1 monthly review (ads/reviews/2026-11.md), start with #1** (pause the new Google DIM campaign, turn old Canada back on at CA$15/day) | DIM campaign: CA$282 since Nov 28, 156 clicks, 0 sales, 0 add-to-carts on the site. Spent CA$33 this week (was ~CA$190); Google brings almost no sales now | ASAP (overdue since Dec 1) |
-| 9 | **Tell the agent who changed Google and Meta Nov 24 to 28** (Google Canada paused, new Google "DIM Supplement / Nov 2026" campaign at CA$25/day on Maximize Clicks, Promotion asset; Meta "BFCM 2026 / CA+US" campaign). Is it Abhi / Everlign? Should Canada stay paused? New Dec 14: did anyone change the DIM campaign around Dec 7 (spend fell from ~CA$27 to ~CA$5/day, CA$0 on Dec 10 and 11)? | Changes aren't in the change logs; Canada was the only Google campaign making money (~CA$103 per sale since Oct 14). Needed to log them and to know who owns what | Overdue (Dec 1) |
+| 10 | **Answer the Dec 1 monthly review (ads/reviews/2026-11.md), start with #1**: DIM is now paused (someone did it ~Dec 16). Left to decide: turn old Canada back on at CA$15/day? | DIM ended at CA$291, 160 clicks, 0 sales. Google has no live campaign since Dec 16; Canada was the only ad making money (~CA$103 per sale) | ASAP (overdue since Dec 1) |
+| 9 | **Tell the agent who changed Google and Meta Nov 24 to 28, and who paused the DIM campaign ~Dec 16** (Google Canada paused, new Google "DIM Supplement / Nov 2026" campaign at CA$25/day on Maximize Clicks, Promotion asset; Meta "BFCM 2026 / CA+US" campaign). Is it Abhi / Everlign? Should Canada stay paused? New Dec 14: did anyone change the DIM campaign around Dec 7 (spend fell from ~CA$27 to ~CA$5/day, CA$0 on Dec 10 and 11)? | Changes aren't in the change logs; Canada was the only Google campaign making money (~CA$103 per sale since Oct 14). Needed to log them and to know who owns what | Overdue (Dec 1) |
 | 1 | **Edit the CA Founder Ad 2023 video** (remove the cocoonskincare.ca ending, CapCut), swap it into the paused ad "CA Founder Ad 2023", turn the ad on | Proven has had no live ads since Nov 10 | ASAP |
-| 6 | Fresh creative for Meta: 3 new ads for January (2 in the TikTok High Estrogen style, 1 new customer testimonial; price + 30-day guarantee up front, per Dec 1 review #7); agree with the new ads manager who makes them | Meta has no live ads; restart in January needs them | Before Jan 1 |
+| 6 | **Fresh creative for Meta: 3 new ads for January** (10 days left) (2 in the TikTok High Estrogen style, 1 new customer testimonial; price + 30-day guarantee up front, per Dec 1 review #7); agree with the new ads manager who makes them | Meta has no live ads; restart in January needs them | Before Jan 1 |
 | 3 | **"How did you hear about us?" after checkout** (Shopify app) | Only clear way to see whether Google or Meta brought each new customer | Overdue |
 | 5 | Optional: Founder Ad (Quiz) video with the cocoonskincare.ca address bar blurred → add as a new ad in Proven | Small; the .ca isn't clickable | Any time |
 
 ## Waiting for Rachel's OK
-- November monthly review (ads/reviews/2026-11.md), proposals 1–4 and 6–9. Main ones: #1 swap Google back (pause the new broad/Max Clicks "DIM Supplement / Nov 2026" campaign: now CA$282, 0 sales as of Dec 13; turn the old Canada campaign back on at CA$15/day: CA$103 per sale since Oct 14). #6 Meta stays at CA$0 in December; restart in January with 3 new ads (#7).
+- November monthly review (ads/reviews/2026-11.md), proposals 1–4 and 6–9. Main ones: #1 turn the old Canada Google campaign back on at CA$15/day (CA$103 per sale since Oct 14). The other half (pause DIM) was done by someone ~Dec 16 (CA$291, 0 sales). #6 Meta stays at CA$0 in December; restart in January with 3 new ads (#7).
 - Closed Dec 7: #5 (Meta BFCM campaign off): it ended on its Nov 30 end date, no spend since (Windsor still reads ACTIVE). Nothing to do.
 
 ## Dropped Dec 14, 2026
@@ -48,6 +48,8 @@ Kept up to date by the ads agent (and the weekly check). Most urgent first. Last
 - Added Google Canada watch rule (CA$600 spent and over ~CA$126 per sale → propose a fix).
 
 ## Agent's upcoming (no action from Rachel)
+- Dec 21 status: Meta CA$0. Google CA$8.46, 0 sales; DIM campaign PAUSED from Dec 16 (not by agent), Canada and US still paused: no Google ads live. Website 133 sessions, 2 orders (returning), 0 new. Search since Oct 16: add-to-cart 4.3%, purchase 2.4% (organic 8.2% / 5.5%, paid 2.3% / 0.8%). Meta targeting OK (Quebec + Past Purchase 180 Days excluded).
+- Dec 28: next weekly check. Jan 1: monthly review (December): plan the January restart (Google Canada, 3 new Meta ads).
 - Dec 14 status: Meta CA$0 (nothing live). Google CA$33 for 0 sales (DIM campaign only, spend slowed). Website 187 sessions, 1 web order (lowest week yet; site up, in stock). Search since Oct 16: add-to-cart 4.2%, purchase 2.4% (organic 7.9% / 5.4%, paid 2.3% / 0.8%).
 - Dec 21: next weekly check. Watch website traffic/orders (if still ~1 web order a week, look for a cause). No Black Friday deadlines left.
 - Dec 7 status: Meta CA$33 (Nov 30 only, BFCM) for 0 click + 1 view sale; nothing since; "Balance | Sales | CA" campaign now reads PAUSED. Google CA$190 for 0 sales (all DIM campaign). Shopify: 0 Meta and 0 Google ad orders this week. Website search since Oct 16: add-to-cart 4.4%, purchase 2.5% (organic 8.5% / 5.8%, paid 2.4% / 0.9%).
