@@ -1,20 +1,20 @@
 # Rachel's ads to-do list
 
-Kept up to date by the ads agent (and the weekly check). Most urgent first. Last full sweep: Oct 16, 2026. Monthly review Dec 1, 2026 (ads/reviews/2026-11.md). Weekly check Dec 28, 2026 (ads/reviews/weekly/2026-12-28.md): Meta CA$0. Google CA$59, 0 sales, all from two new US campaigns that are not in the change log. Website 166 sessions, 6 website orders, 2 new customers (none from ads).
+Kept up to date by the ads agent (and the weekly check). Most urgent first. Last full sweep: Oct 16, 2026. Monthly review Jan 1, 2027 (ads/reviews/2026-12.md): December Google CA$455, 0 sales; Meta CA$0; 4 new customers, none from ads. US Search reaches the ~CA$500 kill line around Jan 5.
 
 ## Open
 | # | To-do | Why it matters | Due |
 |---|---|---|---|
-| 11 | **Confirm who launched "US Search" and "US Shopping" on Google (CA$25/day each).** Is it Logan? If yes, ask for the plan, and why Shopping (on our "rejected" list) | Live and spending since Dec 26 (CA$62 incl. Dec 28, 0 sales), not in the change log. The last US campaign spent ~CA$470 for 0 sales | ASAP |
-| 10 | **Decide with Logan: turn the old Canada Google campaign back on at CA$15/day?** (Dec 1 review #1; the DIM half was done Dec 17) | Canada made sales at ~CA$103 each since Oct 14 and is still off | Overdue (Dec 1) |
+| 11 | **Decide on the two US Google campaigns (Jan 1 review #1: pause both).** Confirm with Logan that they are his | US Search: CA$263 in 6 days, 0 sales, ~CA$51/day on a CA$25 budget. Hits the ~CA$500 kill line around Jan 5 | **Before Jan 5** |
+| 10 | **Decide: turn the old Canada Google campaign back on at CA$15/day as a CA$300 test?** (Jan 1 review #2). First check its CA$84 target: Windsor shows none | Only Google campaign with sales (CA$115 each since Oct 1), but ~CA$207 per new customer | Overdue (Dec 1) |
 | 9 | **Tell the agent who paused Google Canada ~Nov 24 and built the Meta BFCM campaign** (Abhinav / Everlign?). The DIM campaign part is answered: built by Abhinav / Everlign, paused Dec 17 with Rachel's OK | Needed to finish the change logs | Overdue (Dec 1) |
 | 1 | **Edit the CA Founder Ad 2023 video** (remove the cocoonskincare.ca ending, CapCut), swap it into the paused ad "CA Founder Ad 2023", turn the ad on | Proven has had no live ads since Nov 10 | ASAP |
-| 6 | **Fresh creative for Meta: 3 new ads for January** (4 days left on Dec 28) (2 in the TikTok High Estrogen style, 1 new customer testimonial; price + 30-day guarantee up front, per Dec 1 review #7); agree with the new ads manager who makes them | Meta has no live ads; restart in January needs them | Before Jan 1 |
+| 6 | **Make 3 new Meta ads** (2 in the High Estrogen 3 Signs style, 1 new customer testimonial; price + 30-day guarantee early; Jan 1 review #5) | Meta stays at CA$0 until they exist | Overdue (Jan 1) |
 | 3 | **"How did you hear about us?" after checkout** (Shopify app) | Only clear way to see whether Google or Meta brought each new customer | Overdue |
 | 5 | Optional: Founder Ad (Quiz) video with the cocoonskincare.ca address bar blurred → add as a new ad in Proven | Small; the .ca isn't clickable | Any time |
 
 ## Waiting for Rachel's OK
-- November monthly review (ads/reviews/2026-11.md): #1 (rest of it) turn the old Canada Google campaign back on at CA$15/day, agree with Logan first; also #2, #3, #4, #6 to #9. #6: Meta stays at CA$0 in December; restart in January with 3 new ads (#7).
+- December monthly review (ads/reviews/2026-12.md): #1 to #5. It replaces the open proposals from the November review, except logging the Nov 24 to 28 outside changes (to-do #9).
 - Closed Dec 7: #5 (Meta BFCM campaign off): it ended on its Nov 30 end date, no spend since (Windsor still reads ACTIVE). Nothing to do.
 
 ## Dropped Dec 14, 2026
